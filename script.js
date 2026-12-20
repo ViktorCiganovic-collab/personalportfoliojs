@@ -228,7 +228,7 @@ var technicalSkills = [
       { name: "Network Fundamentals", icon: "fa-solid fa-network-wired" },
       { name: "Data Visualization", icon: "fa-solid fa-chart-line" },
       { name: "Responsive Design", icon: "fa-solid fa-mobile-alt" },
-      { name: "Generative AI/LLM integration", icon: "fa-solid fa-robot"}
+      { name: "Generative AI/LLM integration", icon: "fa-solid fa-robot"},
     ]
   }
 ];
@@ -578,11 +578,11 @@ challenges: "Built a responsive Nordic certification platform for booking certif
   },  
   {
     title: "Generative AI Chat Web App",
-    url: "https://www.youtube.com/watch?v=LRRRxFqu1H0",
-    imgUrl: "./images/AI-chatbot.png",
+    url: "https://www.youtube.com/watch?v=g_gdgHoFkms", 
+    imgUrl: "./images/preview.png",
     role: "AI Engineer",
-    technologies: "React, Node.js, Express, Axios, OpenRouter API, AI/LLM integration",
-    challenges: "A generative AI-chatbot and LLM that you can hold conversations with about anything. The AI model understands many different languages."
+    technologies: "React, Node.js, Express, Axios, OpenRouter API, AI/LLM integration, RAG",
+    challenges: "A generative AI-chatbot and LLM that you can hold conversations with about anything. The AI model understands many different languages. with RAG implemented via JSON-based retrieval, conversation history, and LLM fallback."
   }
 ];
   
