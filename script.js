@@ -205,7 +205,8 @@ var technicalSkills = [
       { name: "Webflow", icon: "fa-solid fa-laptop" },
       { name: "Drupal", icon: "fa-brands fa-drupal" },
       { name: "Figma", icon: "fa-brands fa-figma" },
-      { name: "jQuery", icon: "fa-brands fa-js" }
+      { name: "jQuery", icon: "fa-brands fa-js" },
+      { name: "SEO", icon: "fa-solid fa-magnifying-glass" }
     ]
   },
   {
@@ -215,7 +216,8 @@ var technicalSkills = [
       { name: "Azure", icon: "fa-brands fa-microsoft" },
       { name: "MongoDB Atlas", icon: "fa-solid fa-cloud" },
       { name: "GitHub", icon: "fa-brands fa-github" },
-      { name: "Bash", icon: "fa-solid fa-terminal" }
+      { name: "Bash", icon: "fa-solid fa-terminal" },
+      { name: "REST APIs", icon: "fa-solid fa-exchange-alt" }
     ]
   },
   {
@@ -225,7 +227,8 @@ var technicalSkills = [
       { name: "Java", icon: "fa-brands fa-java" },
       { name: "Network Fundamentals", icon: "fa-solid fa-network-wired" },
       { name: "Data Visualization", icon: "fa-solid fa-chart-line" },
-      { name: "Responsive Design", icon: "fa-solid fa-mobile-alt" }
+      { name: "Responsive Design", icon: "fa-solid fa-mobile-alt" },
+      { name: "Generative AI/LLM integration", icon: "fa-solid fa-robot"}
     ]
   }
 ];
@@ -573,6 +576,14 @@ challenges: "Built a responsive Nordic certification platform for booking certif
     technologies: "HTML, CSS, JavaScript",
     challenges: "Built a responsive media player with play, pause, shuffle, track skipping, volume and progress controls, and track metadata display in a clean, transition-friendly interface."
   },  
+  {
+    title: "Generative AI Chat Web App",
+    url: "https://www.youtube.com/watch?v=LRRRxFqu1H0",
+    imgUrl: "./images/AI-chatbot.png",
+    role: "AI Engineer",
+    technologies: "React, Node.js, Express, Axios, OpenRouter API, AI/LLM integration",
+    challenges: "A generative AI-chatbot and LLM that you can hold conversations with about anything. The AI model understands many different languages."
+  }
 ];
   
   
